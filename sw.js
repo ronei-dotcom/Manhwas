@@ -1,7 +1,7 @@
 // Service worker: deixa o app abrir sem internet (mostra a última lista salva).
-const VERSION = 'manhwas-v1';
+const VERSION = 'manhwas-v3';
 const CDN = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js'];
-const SHELL = ['./', 'index.html', 'style.css?v=1', 'app.js?v=1', 'config.js?v=1', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const SHELL = ['./', 'index.html', 'style.css?v=1', 'app.js?v=1', 'config.js?v=1', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
